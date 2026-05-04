@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="menu-panel" id="menu-panel">
+    <div class="menu-card">
+      <img class="menu-hero" src="images/menu-hero.svg" alt="Rock Paper Scissors hero" />
+      <h1>Rock, Paper, Scissors</h1>
+      <p class="instructions">Pick a mode and start the match with icons and smooth play.</p>
+
+      <div class="mode-options">
+        <label class="menu-option">
+          <input type="radio" name="menu-mode" value="cpu" checked />
+          <div class="mode-icon">
+            <img src="images/robot.svg" alt="Computer opponent" />
+          </div>
+          <div class="mode-text">
+            <strong>Play vs Computer</strong>
+            <span>Face the CPU in fast rounds with dynamic feedback.</span>
+          </div>
+        </label>
+        <label class="menu-option">
+          <input type="radio" name="menu-mode" value="player" />
+          <div class="mode-icon">
+            <img src="images/duo.svg" alt="Two players" />
+          </div>
+          <div class="mode-text">
+            <strong>Two Players</strong>
+            <span>Share the screen and challenge a friend.</span>
+          </div>
+        </label>
+      </div>
+
+      <button id="start-btn" class="start-btn">Start Game</button>
+      <p class="menu-subtitle">Mode can still be changed during the game.</p>
+    </div>
+  </section>
+
+  <main class="game-shell hidden" id="game-shell">
+    <header>
+      <h1>Rock, Paper, Scissors</h1>
+      <p class="instructions">Play against the computer or another player with icon buttons and smooth results.</p>
+    </header>
+
+    <section class="mode-panel">
+      <label>
+        <input type="radio" name="play-mode" value="cpu" checked />
+        Play vs Computer
+      </label>
+      <label>
+        <input type="radio" name="play-mode" value="player" />
+        Two Players
+      </label>
+    </section>
+
+    <section class="score-panel">
+      <div class="score-box">
+        <h2>Player 1</h2>
+        <p id="player1-score">0</p>
+      </div>
+      <div class="score-box">
+        <h2>Player 2</h2>
+        <p id="player2-score">0</p>
+      </div>
+      <div class="score-box">
+        <h2>Ties</h2>
+        <p id="ties-score">0</p>
+      </div>
+    </section>
+
+    <section class="choice-panel">
+      <div class="choice-column" id="player1-column">
+        <h3>Player 1</h3>
+        <div class="choices" id="player1-choices">
+          <button class="choice" data-choice="rock">
+            <img class="choice-icon" src="images/rock.svg" alt="Rock icon" />
+            <span>Rock</span>
+          </button>
+          <button class="choice" data-choice="paper">
+            <img class="choice-icon" src="images/paper.svg" alt="Paper icon" />
+            <span>Paper</span>
+          </button>
+          <button class="choice" data-choice="scissors">
+            <img class="choice-icon" src="images/scissors.svg" alt="Scissors icon" />
+            <span>Scissors</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="choice-column" id="player2-column">
+        <h3>Player 2</h3>
+        <div class="choices" id="player2-choices">
+          <button class="choice" data-choice="rock">
+            <img class="choice-icon" src="images/rock.svg" alt="Rock icon" />
+            <span>Rock</span>
+          </button>
+          <button class="choice" data-choice="paper">
+            <img class="choice-icon" src="images/paper.svg" alt="Paper icon" />
+            <span>Paper</span>
+          </button>
+          <button class="choice" data-choice="scissors">
+            <img class="choice-icon" src="images/scissors.svg" alt="Scissors icon" />
+            <span>Scissors</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="result-panel">
+      <p id="round-text">Select a choice to start.</p>
+      <p id="dynamic-snippet" class="snippet">Ready to battle?</p>
+      <div class="round-info">
+        <p><strong>Player 1 chose:</strong> <span id="player1-choice">-</span></p>
+        <p><strong id="player2-label">Computer chose:</strong> <span id="player2-choice">-</span></p>
+      </div>
+      <div class="action-buttons">
+        <button id="change-mode-btn" class="secondary-btn">Change Mode</button>
+        <button id="reset-btn" class="secondary-btn">Reset Scores</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

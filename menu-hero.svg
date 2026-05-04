@@ -1,0 +1,17 @@
+<svg width="280" height="280" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6dd5ed" />
+      <stop offset="100%" stop-color="#45a5d8" />
+    </linearGradient>
+  </defs>
+  <circle cx="140" cy="140" r="130" fill="#0f2a58" />
+  <circle cx="140" cy="140" r="92" fill="url(#heroGrad)" opacity="0.18" />
+  <path d="M80 170c9 12 24 22 40 22s31-10 40-22" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round" />
+  <circle cx="105" cy="110" r="14" fill="#ffffff" />
+  <circle cx="175" cy="110" r="14" fill="#ffffff" />
+  <circle cx="140" cy="80" r="16" fill="#ffffff" opacity="0.72" />
+  <path d="M120 150c-12-15-24-39-10-60 16-24 44-18 52 8 10 30-8 55-28 70" fill="#ffffff" opacity="0.18" />
+  <path d="M175 190l35-35 L210 115" stroke="#ffffff" stroke-width="12" stroke-linecap="round" />
+  <path d="M205 115h15v30" stroke="#ffffff" stroke-width="12" stroke-linecap="round" />
+</svg>
